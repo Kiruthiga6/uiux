@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LAX360 | Premium Mobile Showcase</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- SCROLL PROGRESS BAR -->
+    <div class="scroll-progress">
+        <div class="scroll-progress-bar" id="scrollProgress"></div>
+    </div>
+
+    <!-- TOP INFORMATION BAR -->
+
+    <div class="top-bar">
+
+        <div class="top-info">
+            <span><i class="fa-solid fa-location-dot"></i> Salem, Tamil Nadu</span>
+            <span><i class="fa-solid fa-clock"></i> Open Mon - Sat, 9 AM - 8 PM</span>
+        </div>
+
+        <div class="top-contact">
+            <span><i class="fa-solid fa-phone"></i> 98765 43210</span>
+            <span><i class="fa-brands fa-instagram"></i></span>
+            <span><i class="fa-brands fa-facebook"></i></span>
+            <span><i class="fa-brands fa-youtube"></i></span>
+        </div>
+
+    </div>
+
+
+    <!-- NAVIGATION BAR -->
+
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            <img src="assets/lax360.png" alt="LAX360 Logo" class="brand-logo">
+            <div class="logo-text">LAX360
+                <small>SMARTPHONES • ACCESSORIES</small>
+            </div>
+        </a>
+
+
+        <nav class="nav-links" id="navLinks">
+
+            <a href="#home" class="active">Home</a>
+            <a href="#shop">Products</a>
+            <a href="#categories">Categories</a>
+            <a href="#brands">Brands</a>
+            <a href="#deals">Deals</a>
+            <a href="#about">About Us</a>
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+
+        <div class="nav-icons">
+
+            <button id="searchButton" aria-label="Search" aria-expanded="false" aria-controls="searchPanel">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <button class="menu-button" id="menuButton" aria-label="Open menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+
+        <!-- SEARCH PANEL -->
+
+        <div class="search-panel" id="searchPanel" aria-hidden="true">
+
+            <div class="search-inner">
+
+                <form class="search-box" id="searchForm" role="search" autocomplete="off">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="searchInput" placeholder="Search phones, brands or accessories..." aria-label="Search products">
+                    <button type="button" class="search-clear" id="searchClear" aria-label="Clear search">
+                        <i class="fa-solid fa-circle-xmark"></i>
+                    </button>
+                    <button type="button" class="search-close" id="searchClose" aria-label="Close search">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </form>
+
+                <div class="search-suggestions" id="searchSuggestions">
+                    <span>Popular:</span>
+                    <button type="button" data-search="iPhone">iPhone</button>
+                    <button type="button" data-search="Samsung">Samsung</button>
+                    <button type="button" data-search="Watch">Watch</button>
+                    <button type="button" data-search="Charger">Charger</button>
+                </div>
+
+                <p class="search-count" id="searchCount"></p>
+
+                <div class="search-results" id="searchResults"></div>
+
+                <div class="search-empty" id="searchEmpty">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <h4>No products found</h4>
+                    <p>We could not find a match. Try a different name or brand, like "iPhone" or "Samsung".</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">NEW ARRIVALS 2026</span>
+
+                <h1>
+                    Latest Smartphones.
+                    <span>Ultimate Performance.</span>
+                </h1>
+
+                <p>
+                    Experience next-level technology, stunning designs
+                    and powerful performance. Discover the perfect
+                    smartphone for your lifestyle.
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a href="#shop" class="btn btn-primary">
+                        EXPLORE NOW <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#categories" class="btn btn-outline">
+                        EXPLORE MORE
+                    </a>
+
+                </div>
+
+
+                <div class="hero-benefits">
+
+                    <div class="hero-benefit">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <div>
+                            <strong>100% Genuine</strong>
+                            <small>Original Products</small>
+                        </div>
+                    </div>
+
+                    <div class="hero-benefit">
+                        <i class="fa-solid fa-user-check"></i>
+                        <div>
+                            <strong>Expert Advice</strong>
+                            <small>Friendly Guidance</small>
+                        </div>
+                    </div>
+
+                    <div class="hero-benefit">
+                        <i class="fa-solid fa-handshake"></i>
+                        <div>
+                            <strong>Trusted Service</strong>
+                            <small>Customer Friendly</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-image">
+
+                <div class="hero-glow"></div>
+
+                <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=1000&q=90"
+                    alt="Premium smartphone collection">
+
+                <div class="discount-badge">
+                    <small>UP TO</small>
+                    <strong>25%</strong>
+                    <small>OFF</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORY SECTION -->
+
+        <section class="categories section-padding" id="categories">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">EXPLORE OUR RANGE</span>
+                    <h2>Browse By Category</h2>
+                </div>
+
+                <a href="#shop" class="view-link">
+                    VIEW ALL CATEGORIES →
+                </a>
+
+            </div>
+
+
+            <div class="category-grid">
+
+                <a href="#shop" class="category-card">
+
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=500&q=85"
+                        alt="Smartphones">
+
+                    <h3>Smartphones</h3>
+                    <p>Explore latest mobiles</p>
+
+                </a>
+
+
+                <a href="#shop" class="category-card">
+
+                    <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=500&q=85"
+                        alt="Tablets">
+
+                    <h3>Tablets</h3>
+                    <p>Powerful productivity</p>
+
+                </a>
+
+
+                <a href="#shop" class="category-card">
+
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=85"
+                        alt="Smart Watches">
+
+                    <h3>Smart Watches</h3>
+                    <p>Smart everyday living</p>
+
+                </a>
+
+
+                <a href="#shop" class="category-card">
+
+                    <img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=500&q=85"
+                        alt="Wireless earbuds">
+
+                    <h3>Accessories</h3>
+                    <p>Everyday essentials</p>
+
+                </a>
+
+
+                <a href="#shop" class="category-card">
+
+                    <img src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?auto=format&fit=crop&w=500&q=85"
+                        alt="Phone cases and covers">
+
+                    <h3>Cases & Covers</h3>
+                    <p>Style your device</p>
+
+                </a>
+
+
+                <a href="#shop" class="category-card">
+
+                    <img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=500&q=85"
+                        alt="Mobile charger and charging accessories"
+                        onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1609592806596-b43bada2f4b3?auto=format&fit=crop&w=500&q=85';">
+
+                    <h3>Chargers</h3>
+                    <p>Power up your devices</p>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- SPECIAL DEALS SECTION -->
+
+        <section class="deals-banner section-padding" id="deals">
+
+            <div class="deals-content">
+
+                <span class="eyebrow">SPECIAL OFFERS</span>
+
+                <h2>
+                    Great Offers on
+                    <span>Top Brands</span>
+                </h2>
+
+                <p>
+                    Grab amazing offers on your favourite smartphones
+                    and discover something extraordinary.
+                </p>
+
+                <a href="#shop" class="btn btn-primary">
+                    SEE OFFERS →
+                </a>
+
+            </div>
+
+
+            <div class="deals-products">
+
+                <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=400&q=85"
+                    alt="Smartphone offer">
+
+                <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=400&q=85"
+                    alt="Premium smartphone">
+
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=400&q=85"
+                    alt="Mobile collection">
+
+            </div>
+
+
+            <div class="deals-discount">
+                <small>UP TO</small>
+                <strong>30%</strong>
+                <small>OFF</small>
+            </div>
+
+        </section>
+
+
+        <!-- POPULAR PRODUCTS -->
+
+        <section class="products section-padding" id="shop">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">HANDPICKED FOR YOU</span>
+                    <h2>Featured Devices</h2>
+                </div>
+
+                <a href="#shop" class="view-link">
+                    VIEW ALL DEVICES →
+                </a>
+
+            </div>
+
+
+            <div class="product-grid">
+
+                <!-- PRODUCT 1 -->
+
+                <article class="product-card">
+
+                    <span class="product-tag">BEST SELLER</span>
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=600&q=85"
+                            alt="Premium smartphone">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-brand">APPLE</span>
+
+                        <h3>iPhone 17 Pro</h3>
+
+                        <div class="rating">
+                            ★★★★★ <small>(128 Reviews)</small>
+                        </div>
+
+                        <a href="contact.html" class="learn-more">LEARN MORE <i class="fa-solid fa-arrow-right"></i></a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 2 -->
+
+                <article class="product-card">
+
+                    <span class="product-tag">POPULAR</span>
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=600&q=85"
+                            alt="Premium smartphone">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-brand">APPLE</span>
+
+                        <h3>iPhone 16 Pro</h3>
+
+                        <div class="rating">
+                            ★★★★★ <small>(96 Reviews)</small>
+                        </div>
+
+                        <a href="contact.html" class="learn-more">LEARN MORE <i class="fa-solid fa-arrow-right"></i></a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 3 -->
+
+                <article class="product-card">
+
+                    <span class="product-tag">TRENDING</span>
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=600&q=85"
+                            alt="Smartphone">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-brand">APPLE</span>
+
+                        <h3>iPhone 15 Pro</h3>
+
+                        <div class="rating">
+                            ★★★★★ <small>(75 Reviews)</small>
+                        </div>
+
+                        <a href="contact.html" class="learn-more">LEARN MORE <i class="fa-solid fa-arrow-right"></i></a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 4 -->
+
+                <article class="product-card">
+
+                    <span class="product-tag">FEATURED</span>
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?auto=format&fit=crop&w=600&q=85"
+                            alt="Modern smartphone">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-brand">SAMSUNG</span>
+
+                        <h3>Galaxy S Series</h3>
+
+                        <div class="rating">
+                            ★★★★★ <small>(84 Reviews)</small>
+                        </div>
+
+                        <a href="contact.html" class="learn-more">LEARN MORE <i class="fa-solid fa-arrow-right"></i></a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED PRODUCT SECTION -->
+
+        <section class="featured-product">
+
+            <div class="featured-content">
+
+                <span class="featured-label">LAX360 EXCLUSIVE</span>
+
+                <h2>Meet Your Next<br>Powerful Smartphone.</h2>
+
+                <p>
+                    Experience stunning visuals, powerful performance
+                    and advanced camera technology. Discover a smarter
+                    way to stay connected.
+                </p>
+
+                <div class="featured-details">
+                    <span>📸 Pro Camera</span>
+                    <span>⚡ Fast Performance</span>
+                    <span>🔋 Long Battery Life</span>
+                </div>
+
+                <a href="#shop" class="featured-btn">
+                    Explore Collection <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+            <div class="featured-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=700&q=85"
+                    alt="Premium Smartphone">
+
+            </div>
+
+        </section>
+
+
+        <!-- TRENDING ACCESSORIES SECTION -->
+
+        <section class="products section-padding" id="accessories">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">MORE THAN SMARTPHONES</span>
+                    <h2>Trending Accessories</h2>
+                    <p>Upgrade your everyday technology experience.</p>
+                </div>
+
+                <a href="#categories" class="view-link">
+                    EXPLORE CATEGORIES →
+                </a>
+
+            </div>
+
+
+            <div class="product-grid">
+
+                <!-- WIRELESS EARBUDS -->
+
+                <article class="product-card">
+
+                    <span class="product-tag">TRENDING</span>
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=600&q=85"
+                            alt="Wireless earbuds">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-brand">AUDIO</span>
+
+                        <h3>Wireless Earbuds</h3>
+
+                        <div class="rating">
+                            ★★★★★ <small>Premium Audio</small>
+                        </div>
+
+                        <a href="contact.html" class="learn-more">LEARN MORE <i class="fa-solid fa-arrow-right"></i></a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SMART WATCH -->
+
+                <article class="product-card">
+
+                    <span class="product-tag">POPULAR</span>
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=85"
+                            alt="Smart watch">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-brand">WEARABLES</span>
+
+                        <h3>Smart Watch</h3>
+
+                        <div class="rating">
+                            ★★★★★ <small>Smart Lifestyle</small>
+                        </div>
+
+                        <a href="contact.html" class="learn-more">LEARN MORE <i class="fa-solid fa-arrow-right"></i></a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- TABLET -->
+
+                <article class="product-card">
+
+                    <span class="product-tag">NEW ARRIVAL</span>
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=600&q=85"
+                            alt="Tablet">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-brand">TABLETS</span>
+
+                        <h3>Smart Tablet</h3>
+
+                        <div class="rating">
+                            ★★★★★ <small>Work & Entertainment</small>
+                        </div>
+
+                        <a href="contact.html" class="learn-more">LEARN MORE <i class="fa-solid fa-arrow-right"></i></a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CHARGER -->
+
+                <article class="product-card">
+
+                    <span class="product-tag">ESSENTIAL</span>
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=600&q=85"
+                            alt="Mobile charger">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-brand">POWER ACCESSORIES</span>
+
+                        <h3>Fast Charger</h3>
+
+                        <div class="rating">
+                            ★★★★★ <small>Fast Charging</small>
+                        </div>
+
+                        <a href="contact.html" class="learn-more">LEARN MORE <i class="fa-solid fa-arrow-right"></i></a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- BRANDS SECTION -->
+
+        <section class="brands-section section-padding" id="brands">
+
+            <div class="section-heading centered">
+
+                <span class="eyebrow">OUR COLLECTION</span>
+
+                <h2>Explore Top Brands</h2>
+
+                <p>Discover technology from the world's leading brands.</p>
+
+            </div>
+
+
+            <div class="brand-grid">
+
+                <div class="brand-card">
+                    <i class="fa-brands fa-apple"></i>
+                    <h3>Apple</h3>
+                </div>
+
+                <div class="brand-card">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <h3>Samsung</h3>
+                </div>
+
+                <div class="brand-card">
+                    <i class="fa-solid fa-bolt"></i>
+                    <h3>OnePlus</h3>
+                </div>
+
+                <div class="brand-card">
+                    <i class="fa-solid fa-circle-nodes"></i>
+                    <h3>Xiaomi</h3>
+                </div>
+
+                <div class="brand-card">
+                    <i class="fa-brands fa-google"></i>
+                    <h3>Google</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- WHY CHOOSE US -->
+
+        <section class="why-us section-padding" id="about">
+
+            <div class="section-heading centered">
+
+                <span class="eyebrow">THE LAX360 DIFFERENCE</span>
+
+                <h2>Why Choose Us?</h2>
+
+                <p>
+                    More than a mobile store.
+                    Your trusted technology partner.
+                </p>
+
+            </div>
+
+
+            <div class="benefit-grid">
+
+                <div class="benefit-card">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <h3>Trusted by Thousands</h3>
+
+                    <p>
+                        We focus on quality products
+                        and customer satisfaction.
+                    </p>
+
+                </div>
+
+
+                <div class="benefit-card">
+
+                    <i class="fa-solid fa-tags"></i>
+
+                    <h3>Great Value</h3>
+
+                    <p>
+                        Discover great value on your
+                        favourite technology.
+                    </p>
+
+                </div>
+
+
+                <div class="benefit-card">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                    <h3>Expert Support</h3>
+
+                    <p>
+                        Get help choosing the right
+                        device for your needs.
+                    </p>
+
+                </div>
+
+
+                <div class="benefit-card">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <h3>Quality Assurance</h3>
+
+                    <p>
+                        Choose confidently with clear
+                        product information.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LAX360 STATISTICS -->
+
+        <section class="stats-section">
+
+            <div class="stats-heading">
+                <span class="eyebrow">OUR GROWING COMMUNITY</span>
+                <h2>Technology Meets Trust</h2>
+                <p>Making everyday technology more accessible.</p>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <h2 class="counter" data-target="5000">0</h2>
+                    <p>Products Explored</p>
+                </div>
+
+                <div class="stat-card">
+                    <i class="fa-solid fa-users"></i>
+                    <h2 class="counter" data-target="2500">0</h2>
+                    <p>Happy Customers</p>
+                </div>
+
+                <div class="stat-card">
+                    <i class="fa-solid fa-award"></i>
+                    <h2 class="counter" data-target="25">0</h2>
+                    <p>Popular Brands</p>
+                </div>
+
+                <div class="stat-card">
+                    <i class="fa-solid fa-headset"></i>
+                    <h2 class="counter" data-target="24">0</h2>
+                    <p>Support Availability</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- NEWSLETTER -->
+
+        <section class="newsletter">
+
+            <div class="newsletter-content">
+
+                <span class="eyebrow">STAY UPDATED</span>
+
+                <h2>Subscribe to Our Newsletter</h2>
+
+                <p>
+                    Get the latest updates on new arrivals,
+                    exclusive deals and special offers.
+                </p>
+
+            </div>
+
+
+            <form class="newsletter-form" id="newsletterForm">
+
+                <input type="email"
+                    placeholder="Enter your email address"
+                    required>
+
+                <button type="submit">
+                    SUBSCRIBE →
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer" id="contact">
+
+        <div class="footer-grid">
+
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo footer-logo">
+                    <img src="assets/lax360.png" alt="LAX360 Logo" class="brand-logo">
+                    <div class="logo-text">LAX360</div>
+                </a>
+
+
+                <p>
+                    Your one-stop destination for the latest
+                    smartphones, accessories and smart technology.
+                </p>
+
+
+                <div class="social-links">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+                <a href="#shop">Products</a>
+                <a href="#categories">Categories</a>
+                <a href="#brands">Brands</a>
+                <a href="#deals">Deals</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Our Services</h3>
+
+                <a href="#about">About Us</a>
+                <a href="#brands">Our Brands</a>
+                <a href="contact.html">Visit Our Store</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Contact Us</h3>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Salem, Tamil Nadu, India
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                     98765 43210
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    support@lax360.in
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 LAX360. All Rights Reserved.</p>
+
+            <p>Designed with passion for technology.</p>
+
+        </div>
+
+    </footer>
+<!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
